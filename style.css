@@ -1,0 +1,121 @@
+@font-face {
+    font-family: 'Digital7';
+    src: url('./fonts/digital7-italic.ttf') format('truetype');
+}
+
+body {
+    font-family: 'Digital7', sans-serif;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Aesthetic Deep Navy/Purple Gradient */
+    background:rgba(177, 184, 228, 0.5);
+    
+}
+
+.cont {
+    /* Glassmorphism effect colors */
+    background:rgba(177, 184, 228, 0.5);
+    border-radius: 20px;
+    padding: 80px 30px 40px 30px;
+    text-align: center;
+    width: 450px;
+    height: 500px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    align-items: center;
+}
+
+.circle {
+    width: 140px;
+    height: 140px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 100px;
+    /* Neon Pink/Magenta Glow */
+    color: #653187;
+    text-shadow: 0 0 15px rgba(101, 17, 143, 0.5);
+}
+
+h1 {
+    font-size: 38px;
+    /* Soft white with a hint of blue */
+    color: #1b1a1a;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-shadow: 0 0 15px rgba(121, 80, 141, 0.5);
+
+}
+
+button {
+    padding: 10px 10px; /* Fixed spacing */
+}
+
+.btn {
+    background: #ffffff;
+    font-size: 20px;
+}
+
+.inc,
+
+.dec {
+
+ 
+
+     padding: 5px 20px 5px 20px;
+
+    background-color:#c0a1d5;
+
+    box-shadow: 2 10px 30px rgba(0, 0, 0, 0.1);
+
+    color: rgb(0, 0, 0);
+
+    font-size: 30px;
+
+
+
+
+
+}.inc:hover,
+
+.dec:hover{
+
+     
+
+    background-color:  black;
+    color: #ffffff;
+    box-shadow: 2px 10px 30px rgba(0, 0, 0, 0.1);
+
+    font-size: 30px;
+
+
+
+
+
+}
+
+.reset-btn{
+
+    padding: 10px 20px 10px 20px;
+
+    background-color:#4d345e;
+    
+
+    box-shadow: 2 10px 30px rgba(0, 0, 0, 0.1);
+
+    color: rgb(255, 255, 255);
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+        font-size: 23px;
+        
+
+}
+.reset-btn:hover{
+    background-color:  black;
+    color: #ffffff;
+}
